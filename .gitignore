@@ -1,0 +1,33 @@
+﻿# Skip installers & apps
+Simulator n App/
+
+# ModelSim temporary/build files
+work/
+transcript
+vsim.wlf
+*.wlf
+*.cr.mti
+*.mpf
+*.vstf
+modelsim.ini
+
+# Intel Quartus Prime build files
+db/
+incremental_db/
+output_files/
+*.qpf
+*.qsf
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.done
+*.jdi
+*.sof
+*.pof
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
